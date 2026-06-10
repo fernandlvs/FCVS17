@@ -4,10 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechDrop | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <header>
         <h1>TechDrop Periféricos</h1>
         <nav>
@@ -20,37 +22,18 @@
     </header>
 
     <main>
-        <h2>Nossos Produtos</h2>
-        
-        <ul class="produtos">
+        <div class="container my-5">
+            <h2 class="mb-4">Nossos Produtos</h2>
             
-            <li class="card">
-                <img src="../img/fone.webp" alt="Aqui se encontra uma fone de ouvido sem fio na cor preta" title="Fone TWS Bluetooth 6.0">
-                <h3>Fone TWS Bluetooth 6.0</h3>
-                <p class="preco">R$ 249,00</p>
-                <button class="botao">Comprar</button>
-            </li>
-
-            <li class="card">
-                <img src="../img/teclado.webp" alt="Aqui se encontra um teclado sem fio na cor preta" title="Teclado Sem Fio Logitech">
-                <h3>Teclado Sem Fio Logitech</h3>
-                <p class="preco">R$ 199,99</p>
-                <button class="botao">Comprar</button>
-            </li>
-
-            <li class="card">
-                <img src="../img/mouse.webp" alt="Aqui se encontra um mouse gamer na cor preta" title="Mouse Gamer Corsair Scimitar Elite">
-                <h3>Mouse Gamer Corsair Scimitar Elite</h3>
-                <p class="preco">R$ 319,99</p>
-                <button class="botao">Comprar</button>
-            </li>
-
-        </ul>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4" id="lista-produtos">
+                </div>
+        </div>
     </main>
 
     <footer>
         <p>&copy; 2026 TechDrop - Todos os direitos reservados.</p>
     </footer>
 
+    <script src="../js/script.js"></script>
 </body>
 </html>
